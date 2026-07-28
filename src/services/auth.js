@@ -7,8 +7,8 @@ class AuthService {
 
     constructor(){
         this.client
-            .setProject(conf.projectId)
-            .setEndpoint(conf.endpoint)
+            .setProject(conf.appwrite.projectId)
+            .setEndpoint(conf.appwrite.endpoint)
         this.account = new Account(this.client)
     }
 
